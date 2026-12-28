@@ -237,7 +237,7 @@ A：立刻停止在该钱包的一切操作。助记词等于钱包的全部权�
 <!-- DAILY-AUTO-START -->
 ## 今日 Web3 新项目速览（自动更新）
 
-> 更新：2026-12-28（北京时间）｜ 数据来源：GitHub 公开搜索（近 30 天新建、Star 增长靠前的 Web3 / Crypto / DeFi 项目）
+> 更新：2026-12-29（北京时间）｜ 数据来源：GitHub 公开搜索（近 30 天新建、Star 增长靠前的 Web3 / Crypto / DeFi 项目）
 
 | 项目 | Star | 创建 | 一句话 |
 | --- | ---: | --- | --- |
@@ -247,7 +247,7 @@ A：立刻停止在该钱包的一切操作。助记词等于钱包的全部权�
 | [MobiusQuant/MobiusDM-Console](https://github.com/MobiusQuant/MobiusDM-Console) | 741 | 2026-11-30 | Open-Source Full-Web Raw K-Line Deep-Think Quant Research Wo… |
 | [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) | 462 | 2026-12-22 | Liquid Sonics Cinematic Rooms brings the company's surround … |
 
-**交易所链接核验**：2026-12-28 已检查本文 10 条交易所链接，9/10 可达（仅验证链接可打开，返佣比例以交易所官网公示为准）。
+**交易所链接核验**：2026-12-29 已检查本文 10 条交易所链接，10/10 可达（仅验证链接可打开，返佣比例以交易所官网公示为准）。
 
 还没开户？回到[第一步：选交易所](#第一步选交易所)，按步骤走完注册与 KYC。
 <!-- DAILY-AUTO-END -->
