@@ -1,0 +1,37 @@
+name: Daily guide update
+
+on:
+  schedule:
+    - cron: "10 0 * * *" # 08:10 Asia/Shanghai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-guide-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update daily section and verify exchange links
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_daily.py README.md
+      - name: Commit only when content changed
+        run: |
+          if git diff --quiet; then
+            echo "No changes today."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs: daily Web3 snapshot and link check $(TZ=Asia/Shanghai date +%F)"
+          git push
