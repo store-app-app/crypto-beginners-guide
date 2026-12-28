@@ -83,7 +83,12 @@ def check_exchange_links(readme):
             else:
                 print(f"warn: {u} -> HTTP {e.code}", file=sys.stderr)
         except Exception as e:
-            print(f"warn: {u} -> {e}", file=sys.stderr)
+            # Some exchanges (OKX) return >100 response headers; urllib
+            # refuses to parse them, but the host clearly responded.
+            if "more than 100 headers" in str(e):
+                ok += 1
+            else:
+                print(f"warn: {u} -> {e}", file=sys.stderr)
     return ok, len(targets)
 
 
