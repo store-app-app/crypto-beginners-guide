@@ -2,7 +2,9 @@ name: Daily guide update
 
 on:
   schedule:
-    - cron: "10 0 * * *" # 08:10 Asia/Shanghai
+    - cron: "10 0 * * *" # 08:10 Asia/Shanghai (primary)
+    - cron: "27 0 * * *" # 08:27 Asia/Shanghai (backup if primary is dropped)
+    - cron: "57 0 * * *" # 08:57 Asia/Shanghai (backup)
   workflow_dispatch:
 
 permissions:
@@ -17,14 +19,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Skip backup runs when today's section already exists
+        id: guard
+        run: |
+          TODAY=$(TZ=Asia/Shanghai date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "更新：$TODAY（北京时间）" README.md; then
+            echo "Today's section already generated; skipping backup run."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.skip != 'true'
         with:
           python-version: "3.12"
       - name: Update daily section and verify exchange links
+        if: steps.guard.outputs.skip != 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/update_daily.py README.md
       - name: Commit only when content changed
+        if: steps.guard.outputs.skip != 'true'
         run: |
           if git diff --quiet; then
             echo "No changes today."
