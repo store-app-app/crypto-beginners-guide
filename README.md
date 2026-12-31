@@ -273,17 +273,17 @@ A：立刻停止在该钱包的一切操作。助记词等于钱包的全部权�
 <!-- DAILY-AUTO-START -->
 ## 今日 Web3 新项目速览（自动更新）
 
-> 更新：2026-12-30（北京时间）｜ 数据来源：GitHub 公开搜索（近 30 天新建、Star 增长靠前的 Web3 / Crypto / DeFi 项目）
+> 更新：2026-12-31（北京时间）｜ 数据来源：GitHub 公开搜索（近 30 天新建、Star 增长靠前的 Web3 / Crypto / DeFi 项目）
 
 | 项目 | Star | 创建 | 一句话 |
 | --- | ---: | --- | --- |
-| [superdesk-one/superdesk](https://github.com/superdesk-one/superdesk) | 2,050 | 2026-12-20 | Tokenized stocks next to the real share price, and 22 market… |
-| [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) | 1,288 | 2026-12-03 | Post-quantum BTC transaction authorization using P2MR and ML… |
-| [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) | 506 | 2026-12-22 | Liquid Sonics Cinematic Rooms brings the company's surround … |
-| [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) | 492 | 2026-12-22 | For mixing and mastering engineers, Liquid Sonics Seventh He… |
-| [nekt0/free-trading-apis](https://github.com/nekt0/free-trading-apis) | 426 | 2026-12-18 | OpenTape — 42 free trading API endpoints from 12 providers. … |
+| [superdesk-one/superdesk](https://github.com/superdesk-one/superdesk) | 2,047 | 2026-12-20 | Tokenized stocks next to the real share price, and 22 market… |
+| [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) | 1,323 | 2026-12-03 | Post-quantum BTC transaction authorization using P2MR and ML… |
+| [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) | 577 | 2026-12-22 | Liquid Sonics Cinematic Rooms brings the company's surround … |
+| [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) | 563 | 2026-12-22 | For mixing and mastering engineers, Liquid Sonics Seventh He… |
+| [nekt0/free-trading-apis](https://github.com/nekt0/free-trading-apis) | 428 | 2026-12-18 | OpenTape — 42 free trading API endpoints from 12 providers. … |
 
-**交易所链接核验**：2026-12-30 已检查本文 10 条交易所链接，10/10 可达（仅验证链接可打开，返佣比例以交易所官网公示为准）。
+**交易所链接核验**：2026-12-31 已检查本文 10 条交易所链接，10/10 可达（仅验证链接可打开，返佣比例以交易所官网公示为准）。
 
 还没开户？回到[第一步：选交易所](#第一步选交易所)，按步骤走完注册与 KYC。
 <!-- DAILY-AUTO-END -->
