@@ -112,6 +112,7 @@ Rates and rewards follow each exchange's official announcements.
 2. Keep a simple ledger of buys, sells, and fees.
 3. Learn how wallets and on-chain tools work before using them with real funds.
 4. Stay away from leverage and memecoins until the basics are boring.
+5. Explore market data and on-chain tools at [usdtbi.com](https://www.usdtbi.com/?utm_source=github&utm_medium=readme&utm_campaign=crypto-beginners-guide-en).
 
 ## Compliance and risk notes
 
