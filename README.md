@@ -10,7 +10,7 @@
 ![语言](https://img.shields.io/badge/语言-简体中文%20%2F%20English-14100a?style=flat-square)
 ![新手友好](https://img.shields.io/badge/新手友好-零基础可读-3fb950?style=flat-square)
 
-<sub><b>简体中文</b> · [English](README.en.md)</sub>
+> 🌐 [English](README.en.md) | 简体中文 ｜ [🧰 工具大全 usdtbi.com](https://www.usdtbi.com/?utm_source=github&utm_medium=readme&utm_campaign=crypto-beginners-guide)
 
 [📈 币圈 & Web3 每日飙升榜](https://github.com/store-app-app/crypto-daily-rank) · [🌐 在线榜单](https://store-app-app.github.io/crypto-daily-rank/)
 
